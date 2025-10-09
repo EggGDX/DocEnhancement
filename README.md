@@ -1,5 +1,5 @@
 ## 简介
-这是一个基于PyTorch Lightning构建的文档增强的训练框架，用于复现各种文档矫正与增强的论文，以及一些属于自己的创新.  
+这是一个基于PyTorch Lightning构建的文档增强的训练框架，用于复现各种文档增强的论文，以及一些属于自己的创新.  
 <p align="center">
     <img src="test_dir/vis/1.jpg" alt="示例图片" width="400"/>
 </p>
@@ -51,6 +51,7 @@ pip install -U albumentations opencv-contrib-python jupyter matplotlib lightning
 | IllTr from DocTr | config_illtr_Inv3D.yaml | Inv3D | <ul><li>由于面对大分辨率图片推理成本过高，后续不再更新</li></ul> | enhancement |
 | **drnet_egg** | config_drnet_doc3dshade.yaml | Doc3dShade | <ul><li>已完成：弃用了原文的gcnet，替换为docres的prompt图片预处理方式</li><li>弃用了TV Loss</li></ul> | enhancement |
 | Retinexformer | config_retinexformer_doc3dshade.yaml | Doc3dShade | <ul><li>已完成，但面对模糊图片与某些情况会出现大面空白的情况</li></ul> | enhancement |
+
 
 
 
